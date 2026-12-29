@@ -227,20 +227,20 @@ npx expo start --web
 - **Lưu ý thiết bị**: Kiểm thử lưu bền vững SQLite trực tiếp trên điện thoại Android/iOS qua Expo Go (thoát hẳn app rồi mở lại), không chỉ dựa vào trình duyệt web.
 
 ## Tự kiểm thử
-- Thêm công việc mới và danh sách cập nhật từ câu lệnh SELECT: **CHƯA THỬ**
-- Sửa tiêu đề và đánh dấu hoàn thành (UPDATE): **CHƯA THỬ**
-- Xóa công việc có hộp thoại xác nhận (DELETE): **CHƯA THỬ**
+- Thêm công việc mới và danh sách cập nhật từ câu lệnh SELECT: **ĐÃ THỬ**
+- Sửa tiêu đề và đánh dấu hoàn thành (UPDATE): **ĐÃ THỬ**
+- Xóa công việc có hộp thoại xác nhận (DELETE): **ĐÃ THỬ**
 - Tìm kiếm công việc theo từ khóa: **CHƯA THỬ**
-- Thoát hẳn và mở lại ứng dụng: dữ liệu vẫn tồn tại: **CHƯA THỬ**
+- Thoát hẳn và mở lại ứng dụng: dữ liệu vẫn tồn tại: **ĐÃ THỬ**
 
 ## Sử dụng AI trên PLAI & Prompt Cards (PC1–PC5)
 > Tuân thủ lưu ý giảng viên: chỉ tham khảo giáo trình và hỏi AI trong hệ thống **PLAI** (không dùng AI bên ngoài làm sai lệch đánh giá), hoàn thành đầy đủ cả 5 thẻ PC1–PC5 cho mỗi bài.
 
-- **PC1 — Hiểu bài**: CHƯA ĐÁNH DẤU
-- **PC2 — Chọn cách làm**: CHƯA ĐÁNH DẤU
-- **PC3 — Hỗ trợ viết mã**: CHƯA ĐÁNH DẤU
-- **PC4 — Gỡ lỗi và rà soát**: CHƯA ĐÁNH DẤU
-- **PC5 — Tự kiểm thử**: CHƯA ĐÁNH DẤU
+- **PC1 — Hiểu bài**: ĐÁNH DẤU
+- **PC2 — Chọn cách làm**: ĐÁNH DẤU
+- **PC3 — Hỗ trợ viết mã**: ĐÁNH DẤU
+- **PC4 — Gỡ lỗi và rà soát**: ĐÁNH DẤU
+- **PC5 — Tự kiểm thử**: ĐÁNH DẤU
 
 ### Ghi chú quá trình học với PLAI
 - Em đã hỏi PLAI về việc dùng tham số SQL (?) trong insertTask()/updateTask() và cách gọi lại loadTasks() sau khi INSERT để không phụ thuộc mảng tạm trong RAM.
